@@ -1,8 +1,8 @@
 # React + Tailwind Admin Dashboard Template
 
-A responsive admin dashboard UI built with **React 18**, **Vite**, and **Tailwind CSS**. It ships a single polished dashboard layout plus a library of reusable, copy-paste UI components — charts, tables, forms, cards, dropdowns, switchers, a calendar, profile/settings pages, and authentication screens.
+A responsive admin dashboard UI built with React 18, Vite, and Tailwind CSS. It includes a single dashboard layout plus a library of reusable, copy-paste UI components: charts, tables, forms, cards, dropdowns, switchers, a calendar, profile/settings pages, and authentication screens.
 
-> Frontend only: this is a presentation/UI template. There is no backend, no API integration, and no data persistence — the auth screens and tables are static UI.
+> Frontend only: this is a presentation/UI template. There is no backend, no API integration, and no data persistence. The auth screens and tables are static UI.
 
 **Live demo:** https://admin-dashboard-template-beryl.vercel.app/
 
@@ -25,7 +25,7 @@ A responsive admin dashboard UI built with **React 18**, **Vite**, and **Tailwin
 - Dashboard layout with sidebar, header, and dark-mode toggle
 - Reusable components: stat cards, charts, data tables, dropdowns, checkboxes, switchers
 - Form elements and form-layout pages
-- Auth screens (Sign In / Sign Up) — static UI
+- Auth screens (Sign In / Sign Up), static UI
 - Calendar, Profile, Settings, and UI-element showcase pages
 - Self-hosted Satoshi font
 
