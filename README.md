@@ -14,9 +14,9 @@ A responsive admin dashboard UI built with React 18, Vite, and Tailwind CSS. It 
 ## Tech stack
 
 - React 18
-- Vite 4 (dev server + build)
+- Vite 6 (dev server + build)
 - Tailwind CSS 3 (+ PostCSS, Autoprefixer)
-- React Router 6
+- React Router 7
 - ApexCharts (via `react-apexcharts`) for charts
 - jsVectorMap for the map widget
 
@@ -31,7 +31,7 @@ A responsive admin dashboard UI built with React 18, Vite, and Tailwind CSS. It 
 
 ## Getting started
 
-Requires Node.js 14.16+ (npm included).
+Requires Node.js 20+ (npm included).
 
 ```bash
 # install dependencies
